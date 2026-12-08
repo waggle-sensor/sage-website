@@ -4,7 +4,7 @@ import './camp.css'
 
 import {
   projects, days, levels, skills, agreement, quotes, surveyN,
-  THEMES, totalParticipants, sites, type Theme,
+  THEMES, totalParticipants, sites,
 } from './campData'
 
 // Summary graphics for the camp write-up. Three small, quiet figures rather

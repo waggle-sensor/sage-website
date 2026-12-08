@@ -9,13 +9,16 @@ module.exports = {
   parser: '@typescript-eslint/parser',
   plugins: ['@typescript-eslint'],
   root: true,
+  env: {
+    node: true,
+  },
   'rules': {
     'indent': ['error', 2],
     'linebreak-style': ['error','unix'],
     'quotes': ['error', 'single', {'allowTemplateLiterals': true}],
     'spaced-comment': ['error', 'always'],
     'react/prop-types': 0,
-    '@typescript-eslint/no-unused-vars': 'error',
+    '@typescript-eslint/no-unused-vars': ['error', {ignoreRestSiblings: true}],
     'react/no-unescaped-entities': [
       'error',
       {

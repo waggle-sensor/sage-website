@@ -6,7 +6,7 @@ import us from '@site/static/geo/states-albers-10m.json'
 
 import './camp.css'
 
-import {sites, offMapSites, totalParticipants, type Site} from './campData'
+import {sites, totalParticipants, type Site} from './campData'
 
 // Where the camp's people came from: one dot per campus, sized by how many
 // participants it sent, on the same Albers projection the homepage node map uses.
@@ -119,8 +119,6 @@ export default function AttendeeMap() {
     () => path(topojson.feature(us as any, (us as any).objects.nation) as any), [])
   const stateMesh = useMemo(
     () => path(topojson.mesh(us as any, (us as any).objects.states, (a, b) => a !== b) as any), [])
-
-  const mappedPeople = sites.reduce((s, x) => s + x.people, 0)
 
   return (
     <figure className="camp-figure">

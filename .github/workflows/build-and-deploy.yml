@@ -47,4 +47,5 @@ jobs:
           else
             npm i
           fi
+          npm run lint
           npm run deploy

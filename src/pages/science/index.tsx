@@ -341,6 +341,7 @@ export default function ScienceIndex() {
           <DocRootLayoutSidebar
             sidebar={sidebarItems}
             hiddenSidebarContainer={false}
+            // eslint-disable-next-line @typescript-eslint/no-empty-function
             setHiddenSidebarContainer={() => {}}
           />
           <main className="max-w-screen-lg mx-auto px-4 py-8 w-full">
