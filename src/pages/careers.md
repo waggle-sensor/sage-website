@@ -22,16 +22,13 @@ tracking data in a coastal wetland—then Sage is the place for you. Read more a
 ## Open Positions
 ---
 
-### Site Reliability Engineer
-Join the team and help manage one of the most advanced AI-enabled sensor networks
-in the world. You’ll support nearly 500 remote edge-AI systems deployed across
-the United States. This role offers hands-on experience with cutting-edge
-cloud infrastructure, Kubernetes, and edge AI, plus opportunities to grow your
-career while making a real impact.
+### Visiting Research Software Engineer
+Join the Sage team and help build one of the most advanced AI-enabled sensor networks in the world.  The Visiting Research Software Engineer will develop, test, deploy, and maintains software for Sage, a distributed software-defined sensor network and edge computing cyberinfrastructure for artificial intelligence and scientific sensing.  Working with a team of software engineers, researchers, and scientists, the engineer builds reliable software spanning resource-constrained edge devices, GPU-enabled systems, and cloud-hosted services for a national-scale research platform.
+
 
 <Button
   variant="contained"
-  href="https://careers.northwestern.edu/psp/hrnu_er/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=52172&PostingSeq=1"
+  href="https://www.indeed.com/viewjob?jk=2dc714ad3534a740"
   sx={{textTransform: 'none', marginBottom: 4, '&:hover': {color: '#fff', opacity: .8}}}
 >
   <span>Apply Here</span>
